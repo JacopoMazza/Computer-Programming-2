@@ -31,15 +31,6 @@ Navigate to the desired assignment folder and run the `Main.java` file.
 
 ---
 
-## 🧪 Example: Running an Assignment
-
-```bash
-cd Assignments/Assignment_1
-javac Main.java
-java Main
-```
-
----
 
 ## 🧾 Notes
 
