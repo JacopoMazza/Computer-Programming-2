@@ -1,0 +1,97 @@
+118	 |  Oscar Lucas
+117	 |  Moriah Gutierrez
+121	 |  Lorelai Cannon
+112	 |  Harley Manning
+105	 |  Lexie Sutton
+113	 |  Jase Pruitt
+127	 |  Patricia Esparza
+102	 |  Eduardo Glenn
+107	 |  Russell Fleming
+103	 |  Savannah Vega
+120	 |  Estrella Lyons
+125	 |  Marques Dickerson
+111	 |  Bernard Craig
+101	 |  Clayton Moreno
+119	 |  Kody Vega
+130	 |  Adeline Mcgee
+110	 |  Ivan Pitts
+129	 |  Isabela Anderson
+108	 |  Augustus Snyder
+126	 |  Gaige Petersen
+128	 |  Evie Solis
+115	 |  Colby Meyer
+122	 |  Johan Hubbard
+104	 |  Makena Huang
+106	 |  Monica Ball
+109	 |  Dawson Roach
+114	 |  Mason Barker
+116	 |  Amiah Farrell
+123	 |  Brynn Guzman
+124	 |  Dalton Shepherd
+132	 |  Adeline Meyer
+10048|2005 |Why are the Secondary Stars in Polars So Normal? (T. E. Harrison, S. B. Howell, P. Szkody, F. A. Cordova)|Astrophys.J., 632, L123-L126|Journal Article
+10026|2003 |A Medium Deep Chandra and Subaru Survey of the 13 Hr XMM/ROSAT Deep Survey Area (McHardy, I., Gunn, K., Newsam, A., Mason, K., Page, M., Takata, T., Sekiguchi, K., Sasseen, T., Cordova, F., Jones, L.)|MNRAS, 342,   p. 802|Journal Article
+10005|2002 |First XMM-Newton Observations of Strongly Magnetic Cataclysmic Variables II: Timing Studies of DP Leo and WW Hor (Pandel, D., Cordova, F. A., Shirey, R., Cropper, M., Mason, K. O., Ramsay, G., & Kilkenny, D.)|MNRAS, 332, 116|Journal Article
+10037|2004 |Relativistic O VIII Emission and Ionized Outflow in NGC 4051 Measured with XMM-Newton (Ogle, P.M., Mason, K.O., Page,|Astrophys. J., 606, p. 151|Journal Article
+10034|2004 |XMM-Newton Observations of PSR B1706-44 (McGowan, K.E.,Zane, S., Cropper, M., Kennea, J.A., Cordova, F.A., Ho, C., Sasseen, T., Vestrand, W.T.|Astrophys. J., 600, p. 343|Journal Article
+10030|2003 |XMM-Newton RGS Spectroscopy of LMC X-3 (Page, M.J., Soria, R., Wu, K., Mason, K.O., Cordova, F.A., Priedhorsky, W.C.)|MNRAS, 345, p. 639|Journal Article
+10014|2001 |XMM-Newton first light observations of the Hickson Galaxy Group 16, (M.J.L. Turner, J.N. Reeves, T.J. Ponman, M. Arnaud, M. Barbera, P.J. Bennie,M. Boer, U. Briel, I. Butler, J. Clavel, P. Dhez, F. Cordova, et al.)|Astronomy & Astrophysics, vol 365, p.110|Journal Article
+10027|2003 |The NASA-MIDEX Swift Mission, (Chincarini, G., et al. incl. Cordova, F.)|Proceedings of the ESO- CERN-ESA Symposium ? Astronomy, Cosmology, and Fundamental Physics?; Garching, Germany, 4-7 March 2002, p. 432|Proceedings
+10043|2005 |Irregular Mass Transfer in the Polars VV Puppis and V393 Pavonis During the Low State (Pandel, D., and Cordova, F.A.)|Astrophys. J., 620, p. 416|Journal Article
+10004|2001 |First XMM-Newton Observations of Strongly Magnetic Cataclysmic Variables I: Spectral Studies of DP Leo and WW Hor, (Ramsay, G., Cropper, M., Cordova, F. A., Mason, K. O., Much, R., Pandel, D., & Shirey, R.)|MNRAS, 326, L27|Journal Article
+10053|2006 |X-ray Spectra of Sources in the 13 Hr XMM-Newton/Chandra Deep Field, M.J. Page, N.S.|MNRAS, 369, 156|Journal Article
+10031|2003 |X-ray and Ultraviolet Observations of the Dwarf Nova VW Hyi in Quiescence (Pandel, Dirk, Cordova, France A., Howell, Steve B.)|MNRAS, 346, 1231|Journal Article
+10040|2004 |XMM-Newton Observations of the Eclipsing Polar EP Dra (Ramsay, G., Bridge, C.M., Cropper, M., Mason, K.O., Cordova, F.A., Priedhorsky, W.)|MNRAS, 354, p. 773|Journal Article
+10020|2002 |Three Polars and a Dwarf Nova: Multiwavelength Studies of Eclipsing Cataclysmic Variable Stars with XMM-Newton, (Cordova, F., and Pandel, D.)|Jan van Paradijs Memorial Symposium, Astronomical Society of the Pacific, editors EPJ van den Heuvel, L. Kaper, E. Rol|Proceedings
+10017|2002 |First XMM-Newton Observations of Strongly Magnetic Cataclysmic Variables II: Timing Studies of DP Leo and WW Hor (Pandel, D., Cordova, F. A., Shirey, R., Cropper, M., Mason, K. O., Ramsay, G., & Kilkenny, D.)|MNRAS, 332, 116|Journal Article
+10033|2004 |An XMM and Chandra view of massive clusters of galaxies to z=1 (Jones, L.R., Maughan, B.J., Ebeling, H., Scharf, C., Perlman, E., Lumb, D., Gondoin, P., Mason, K.O., Cordova, F., Priedhorsky, W.C.)|Clusters of Galaxies: Probes of Cosmological Structure and Galaxy Evolution, from the Carnegie Observatories Centennial Symposia. Carnegie Observatories Astrophysics Series. Edited by J.S. Mulchaey, A. Dressler, and A. Oemler, 2004. Pasadena: Carnegie Observatories|Proceedings
+10016|2001 |First XMM-Newton Observations of Strongly Magnetic Cataclysmic Variables I: Spectral Studies of DP Leo and WW Hor, (Ramsay, G., Cropper, M., Cordova, F. A., Mason, K. O., Much, R., Pandel, D., & Shirey, R.)|MNRAS, 326, L27|Journal Article
+10002|2001 |XMM-Newton first light observations of the Hickson Galaxy Group 16, (M.J.L. Turner,J.N. Reeves, T.J. Ponman, M. Arnaud, M. Barbera, P.J. Bennie, M. Boer, U. Briel, I. Butler, J. Clavel, P. Dhez, F. Cordova, et al.)|Astronomy & Astrophysics, vol 365, p.110|Journal Article
+10025|2002 |XMM-Newton Observations of a Possible Light Echo in the Seyfert 1 Nucleus of NGC 4051, (Mason, K., McHardy, I., Page, M. Uttley, P., Cordova, F., Maraschi, L, Priedhorsky, W., Puchnarewicz, E., Sasseen, T.)|Astrophys. J. , 580L, p. 117|Journal Article
+10052|2006 |XMM-Newton Observes CLJ0152.7-1357: A Massive Cluster Forming at Merger Crossroads at Z = 0.83 (B.J. Maughan, S.C. Ellis, L.R. Jones, K.O. Mason, F. A. Cordova, W. Priedhorsky)|Astrophys. J., 640, 219|Journal Article
+10035|2004 |XMM-Newton Observations of Three Short-Period Polars: V347 Pav, GG Leo and EU UMa (Ramsay, G., Cropper, M., Mason, K.O., Cordova, F.A., Priedhorsky, W.)|MNRAS, 347, p. 95|Journal Article
+10003|2001 |Early Results from the XMM- Newton Optical Monitor, (J. Kennea, K, Mason, F. Cordova, T Sasseen, R. Shirey, D. Pandel, J. West)Proceedings of X-ray Astronomy 2000, Palermo, Italy, September 2000.|Publications of the Astronomical Society of the Pacific Conference Series. Eds. R. Giacconi, L. Stella and S. Serio|Proceedings
+10051|2006 |Bright X-ray Transients in M31: 2004 July XMM-Newton Observations by S. Trudolyubov, W. Priedhorsky, and F. Cordova|Astrophys. J., 645, 277|Journal Article
+10010|2002 |On the X-ray source luminosity distributions in the bulge and disk of M31: first results from the XMM-Newton Survey, (Trudolyubov, S., Borozdin, K., Priedhorsky, W. C., Mason, K. O., Cordova, F. A.)|Astrophys. J., 571L, p.17|Journal Article
+10012|2002 |The Discovery of 2.78 Hour Periodic Dips in the X-ray Flux from Globular Cluster Source BO 158 in M31 (Trudolyubov, S., Borozdin, K., Priedhorsky, W., Osborne, Watson, M., J., Mason, K., Cordova, F.)|Astrophys. J. , 581L, p. 27|Journal Article
+10049|2006 |Probing the Pulsar Wind Nebula of PSR B0355+54 (64305) by K.E. McGowan, W.T. Vestrand, J.A. Kennea, S. Zane, M. Cropper, F.A. Cordova|Astrophys.J., 647, p. 1300|Journal Article
+10011|2002 |XMM-Newton observes flaring in the polar UZ For during a low state (Pandel, D. & Cordova, F.)|MNRAS, 336, p. 1049|Journal Article
+10042|2004 |Far Ultraviolet Spectroscopic Explorer Spectroscopy of the Transitional Magnetic Cataclysmic Variable V405 Aurigae (Sing, D.K., Howell, S.B., Szkody, P., Cordova, F.A.)|PASP, 116, p. 1056|Journal Article
+10046|2005 |XMM-Newton 13H Deep field - I. X-ray Sources (Loaring, N.S., Dwelly, T., Page, M.J., Mason, K., McHardy I., Gunn, K., Moss, D., Seymour, N., Newsam, A.M., Takata, T., Sekguchi, K., Sasseen, T., Cordova, F.)|MNRAS, 362, 1371|Journal Article
+10009|2002 |Correlated Multiwavelength Emission from the X-ray-bright Seyfert Galaxy III Zw 2 (Salvi, N.J., Page, M.J., Stevens, J.A., Wu, K., Mason, K.O., Aller, M.F., Aller, H.D., Terasranta, H., Romero-Colmenero, E., Cordova, F.A., Priedhorsky, W.C.)|MNRAS, 335, p. 177|Journal Article
+10022|2002 |On the X-ray source luminosity distributions in the bulge and disk of M31: first results from the XMM-Newton Survey, (Trudolyubov, S., Borozdin, K., Priedhorsky, W. C., Mason, K. O., Cordova, F. A.)|Astrophys. J., 571L, p.17|Journal Article
+10029|2003 |Detection of Pulsed X-Ray Emission from XMM-Newton Observations of PSR J0538+2817 (McGowan, K.E., Kennea, J.A., Zane, S., Cordova, F.A., Cropper, M., Ho, C., Sasseen, T., Vestrand, W.T.)|Astrophys. J., 591, 380|Journal Article
+10041|2004 |XMM-Newton Observations of Warm Absorbers in PG Quasars (Ashton, C.E., Page, M.J., Blustin, A.J., Puchnarewicz, E.M., Branduardi-Raymont, G., Mason, K.O., Cordova, F.A., Priedhorsky, W.C.)|MNRAS, 355, p. 73|Journal Article
+10045|2005 |X-ray Observations of the Boundary Layer in Dwarf Novae at Low Accretion Rates (D. Pandel, F. A. Cordova, K. O. Mason, W. C. Priedhorsky)|Astrophys. J., 626, p. 396|Journal Article
+10021|2002 |Correlated Multiwavelength Emission from the X-ray-bright Seyfert Galaxy III Zw 2 (Salvi, N.J., Page, M.J., Stevens, J.A., Wu, K., Mason, K.O., Aller, M.F., Aller, H.D., Terasranta, H., Romero-Colmenero, E., Cordova, F.A., Priedhorsky, W.C.)|MNRAS, 335, p. 177|Journal Article
+10006|2002 |New Constraints on Galaxy Evolution from the Optical Monitor on XMM-Newton, (Sasseen, T. P., Eisenman, I., Mason, K. O., and the Optical Monitor Team)|New Visions of the X-ray Universe in the XMM-Newton and Chandra Era, ed. F. Jansen, ESA SP-488|Proceedings
+10039|2004 |XMM-Newton Observations of Polars in Low Accretion States (Ramsay, G., Croper, M., Wu, K.,Mason, K. O., Cordova, F.A., Priedhorsky, W.)|MNRAS, 350, p. 1373|Journal Article
+10008|2002 |Three Polars and a Dwarf Nova: Multiwavelength Studies of Eclipsing Cataclysmic Variable Stars with XMM-Newton, (Cordova, F., and Pandel, D.)|Jan van Paradijs Memorial Symposium, Astronomical Society of the Pacific, editors EPJ van den Heuvel, L. Kaper, E. Rol|Proceedings
+10023|2002 |XMM-Newton observes flaring in the polar UZ For during a low state (Pandel, D. & Cordova, F.)|MNRAS, 336, p. 1049|Journal Article
+10032|2004 |Massive Clusters of Galaxies to Z=1 (Jones, L.R., Maughan, B.J., Ebeling, H., Scharf, C., Perlman, E., Lumb, D., Gondoin, P., Mason, K.O., Cordova, F., Priedhorsky, W.C.)|Memorie della Societa Astronomica Italiana, v.75, p.538 (2004)|Journal Article
+10050|2006 |Low State, Phase-Resolved IR Spectroscopy of VV Puppis (Howell, S. B., Harrison, T. E., Campbell, R. K., Cordova, F. A., Szkody, P.)|Astron. J., 131, 2216|Journal Article
+10007|2002 |XMM-Newton sets the record straight: No X-ray emission detected from PSR J0631+1036, (Kennea, J., Cordova, F. A., Chatterjee, S., Cordes, J., Ho, C., Much, R., Oosterbroek, T., Parmar, A.)|New Visions of the X-ray Universe in the XMM-Newton and Chandra Era, ed. F. Jansen, ESA SP-488|Proceedings
+10001|2001 | The XMM-Newton Optical/UV Monitor Telescope, (K. O. Mason,A. Breeveld, R. Much, M. Carter,F. A.Cordova, M.S. Cropper, J. Fordam, H. Huckle, C. Ho, H. Kawakami, J. Kennea, T. Kennedy, J. Mittaz, D. Pandel, W.C. Priedhorsky, T. Sasseen, R. Shirey, P. Smith, J.-M. Vreux)|Astronomy & Astrophysics, vol 365, p.36|Journal Article
+10018|2002 |New Constraints on Galaxy Evolution from the Optical Monitor on XMM-Newton, (Sasseen, T. P., Eisenman, I., Mason, K. O., and the Optical Monitor Team)|New Visions of the X-ray Universe in the XMM-Newton and Chandra Era, ed. F. Jansen, ESA SP-488|Proceedings
+10028|2003 |The X-ray spectrum of the Seyfert I galaxy Mrk 766: Dusty Warm Absorber or Relativistic Emission Lines? (Mason, K. O., Branduardi-Raymont, G., Ogle, P. M., Page, M. J., Puchnarewicz, E. M., Behar, E., Cordova, F. A., Davis, S., Maraschi, L., McHardy, I. M., O'Brien, P. T., Priedhorsky, W. C., & Sasseen, T. P.)|Astrophys. J., 582, p. 95|Journal Article
+10036|2004 |XMM-Newton Spectroscopy of High-Redshift Quasars (Brocksopp, C., Puchnarewicz, E.M., Mason, K.O., Cordova, F.A., Priedhorsky, W.C.)|MNRAS, 349, p. 687|Journal Article
+10024|2002 |The Discovery of 2.78 Hour Periodic Dips in the X-ray Flux from Globular Cluster Source BO 158 in M31 (Trudolyubov, S., Borozdin, K., Priedhorsky, W., Osborne, Watson, M., J., Mason, K., Cordova, F.)|Astrophys. J. , 581L, p. 27|Journal Article
+10047|2005 |XMM-Newton Observations of the M31 Northern Disk: Properties of Selected X-ray Sources and Diffuse Emission (Trudolyubov, S., Kotov, O., Priedhorsky, W., Cordova, F., Mason, K.)|Astrophys. J., 634, pp. 314- 331|Journal Article
+10044|2005 |XMM-Newton Observations of the Ultra-Compact Binary RX J1914+24 (Ramsay, G., Hakala, P., Wu, K., Cropper, M., Mason, K.O., Cordova, F.A., Priedhorsky, W.)|MNRAS, 357, p. 49|Journal Article
+10013|2001 | The XMM-Newton Optical/UV Monitor Telescope, (K. O. Mason, A. Breeveld, R. Much, M. Carter,F. A. Cordova, M.S. Cropper, J. Fordam, H. Huckle, C. Ho, H. Kawakami, J. Kennea, T. Kennedy, J. Mittaz, D. Pandel, W. C. Priedhorsky, T. Sasseen, R. Shirey, P. Smith, J.-M. Vreux)|Astronomy & Astrophysics, vol 365, p.36|Journal Article
+10015|2001 |Early Results from the XMM- Newton Optical Monitor, (J. Kennea, K, Mason, F. Cordova, T Sasseen, R. Shirey, D. Pandel, J. West)Proceedings of X-ray Astronomy 2000, Palermo, Italy, September 2000.|Publications of the Astronomical Society of the Pacific Conference Series. Eds. R. Giacconi, L. Stella and S. Serio|Proceedings
+10019|2002 |XMM-Newton sets the record straight: No X-ray emission detected from PSR J0631+1036, (Kennea, J., Cordova, F. A., Chatterjee, S., Cordes, J., Ho, C., Much, R., Oosterbroek, T., Parmar, A.)|New Visions of the X-ray Universe in the XMM-Newton and Chandra Era, ed. F. Jansen, ESA SP-488|Proceedings
+201|118	|2025-01-10|10008
+202|117	|2024-12-12|10013
+203|121	|2024-10-07|10017
+204|112	|2024-11-10|10018
+205|105	|2024-11-22|10019
+206|113	|2025-01-10|10019
+207|127	|2024-12-04|10024
+208|102	|2025-01-02|10034
+209|107	|2025-01-07|10036
+210|103	|2025-01-20|10037
+211|120	|2024-09-10|10039
+212|125	|2024-10-19|10046
+
+
